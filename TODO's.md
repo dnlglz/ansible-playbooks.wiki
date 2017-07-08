@@ -13,4 +13,5 @@
     * Development.
     * Server.
 * Install/update script.
+* Debian/Archlinux families compatible.
 * ~~Create ansible structure~~.
